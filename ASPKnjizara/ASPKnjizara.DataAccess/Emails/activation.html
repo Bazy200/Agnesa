@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nalog aktiviran — Agnesa.</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap');
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: #EDE3CC;
+      font-family: 'EB Garamond', Georgia, 'Times New Roman', serif;
+      font-size: 16px;
+      color: #4a3f2f;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrapper {
+      max-width: 600px;
+      margin: 48px auto;
+      padding: 0 16px 48px;
+    }
+
+    .header {
+      text-align: center;
+      padding: 40px 0 28px;
+      border-bottom: 1px solid #C3AF89;
+    }
+
+    .brand {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 44px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: #6b5637;
+      line-height: 1;
+    }
+
+    .brand-dot {
+      color: #DBC38C;
+    }
+
+    .tagline {
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #9F8D73;
+      margin-top: 8px;
+    }
+
+    .card {
+      background-color: #F2E5BB;
+      border: 1px solid #C3AF89;
+      border-top: 3px solid #DBC38C;
+      padding: 44px 48px 40px;
+    }
+
+    .check-wrap {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .check-circle {
+      display: inline-block;
+      width: 56px;
+      height: 56px;
+      border: 2px solid #C3AF89;
+      border-radius: 50%;
+      line-height: 56px;
+      font-size: 22px;
+      color: #DBC38C;
+      background-color: #EDE3CC;
+    }
+
+    .status-line {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 11px;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: #9F8D73;
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .greeting {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 28px;
+      font-weight: 500;
+      color: #4a3f2f;
+      margin-bottom: 6px;
+      line-height: 1.25;
+    }
+
+    .greeting em {
+      font-style: italic;
+      color: #7a6545;
+    }
+
+    .greeting-sub {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 17px;
+      font-style: italic;
+      color: #9F8D73;
+      margin-bottom: 26px;
+    }
+
+    .body-text {
+      font-size: 17px;
+      line-height: 1.75;
+      color: #5c4e38;
+      margin-bottom: 18px;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid #C3AF89;
+      margin: 28px 0;
+    }
+
+    .features {
+      list-style: none;
+      margin: 0 0 10px;
+      padding: 0;
+    }
+
+    .features li {
+      font-size: 16px;
+      color: #5c4e38;
+      line-height: 1.7;
+      padding: 6px 0 6px 26px;
+      position: relative;
+      border-bottom: 1px dotted #C3AF89;
+    }
+
+    .features li:last-child {
+      border-bottom: none;
+    }
+
+    .features li::before {
+      content: '›';
+      position: absolute;
+      left: 6px;
+      color: #DBC38C;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .btn-wrap {
+      text-align: center;
+      margin: 32px 0 8px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #DBC38C;
+      color: #3d2e18 !important;
+      text-decoration: none;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      padding: 14px 42px;
+      border: 1px solid #C3AF89;
+    }
+
+    .btn-sub {
+      text-align: center;
+      font-size: 13px;
+      color: #9F8D73;
+      margin-top: 10px;
+      font-style: italic;
+    }
+
+    .closing {
+      margin-top: 34px;
+    }
+
+    .closing p {
+      font-size: 16px;
+      color: #5c4e38;
+      line-height: 1.7;
+    }
+
+    .signature {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 21px;
+      font-style: italic;
+      color: #6b5637;
+      margin-top: 6px;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 24px 0 0;
+      border-top: 1px solid #C3AF89;
+    }
+
+    .footer p {
+      font-size: 12px;
+      color: #9F8D73;
+      letter-spacing: 0.04em;
+      line-height: 1.8;
+    }
+
+    .footer a {
+      color: #9F8D73;
+      text-decoration: underline;
+    }
+
+    .footer-brand {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 16px;
+      font-weight: 500;
+      color: #C3AF89;
+      margin-bottom: 6px;
+      letter-spacing: 0.08em;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+
+    <div class="header">
+      <div class="brand">Agnesa<span class="brand-dot">.</span></div>
+      <div class="tagline">Knjižara &nbsp;·&nbsp; Od 2024.</div>
+    </div>
+
+    <div class="card">
+
+      <div class="check-wrap">
+        <div class="check-circle">✓</div>
+      </div>
+
+      <div class="status-line">Nalog je uspešno aktiviran</div>
+
+      <div class="greeting">
+        <em>{{FirstName}} {{LastName}}</em>,
+      </div>
+      <div class="greeting-sub">dobrodošli u Agnesu.</div>
+
+      <p class="body-text">
+        Vaš nalog je potvrđen i od ovog trenutka imate potpun pristup našoj knjižari. Radujemo se što ste deo naše zajednice.
+      </p>
+
+      <hr class="divider" />
+
+      <p class="body-text" style="margin-bottom:14px;">Šta možete da uradite:</p>
+
+      <ul class="features">
+        <li>Pregledajte naš katalog i pronađite sledeće štivo</li>
+        <li>Pratite status narudžbina na jednom mestu</li>
+        <li>Sačuvajte omiljene naslove za kasniju kupovinu</li>
+        <li>Budite prvi obavešteni o novitetima i popustima</li>
+      </ul>
+
+      <div class="btn-wrap">
+        <a href="{{StoreUrl}}" class="btn">Idite u knjižaru</a>
+      </div>
+      <div class="btn-sub">Jer svaka dobra priča počinje negde.</div>
+
+      <div class="closing">
+        <p>Srdačan pozdrav,</p>
+        <div class="signature">Tim Agnesa.</div>
+      </div>
+
+    </div>
+
+    <div class="footer">
+      <div class="footer-brand">Agnesa.</div>
+      <p>
+        Ovaj e-mail je automatski generisan, molimo vas da ne odgovarate na njega.<br>
+        Za sva pitanja kontaktirajte nas putem <a href="mailto:podrska@agnesa.rs">podrska@agnesa.rs</a>
+      </p>
+      <p style="margin-top:10px;">
+        &copy; 2024 Agnesa knjižara. Sva prava zadržana.
+      </p>
+    </div>
+
+  </div>
+</body>
+</html>

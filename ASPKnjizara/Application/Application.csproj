@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Commands\Orders\" />
+    <Folder Include="Queries\Books\" />
+    <Folder Include="Queries\Discounts\" />
+    <Folder Include="Queries\DiscountName\" />
+    <Folder Include="Queries\Statuses\" />
+    <Folder Include="Queries\Publishers\" />
+  </ItemGroup>
+
+</Project>
