@@ -1,0 +1,13 @@
+<mat-toolbar class="admin-toolbar">
+  @if (isMobile()) {
+    <button mat-icon-button (click)="toggleSidenav.emit()">
+      <mat-icon>menu</mat-icon>
+    </button>
+  }
+  <span class="toolbar-brand fw-semibold">Agnesa. Admin</span>
+  <span class="flex-grow-1"></span>
+  <a mat-stroked-button routerLink="/home" class="back-btn">
+    <mat-icon>arrow_back</mat-icon>
+    Povratak na sajt
+  </a>
+</mat-toolbar>

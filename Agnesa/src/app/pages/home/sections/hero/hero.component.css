@@ -1,0 +1,40 @@
+.hero-section {
+  background: linear-gradient(135deg, var(--color-tan) 0%, var(--color-brown) 100%);
+  padding: 80px 32px;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero-title {
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.hero-subtitle {
+  line-height: 1.6;
+  opacity: 0.98;
+}
+
+.hero-btn-primary {
+  letter-spacing: 0.05em;
+}
+
+.hero-btn-primary:hover {
+  --mdc-protected-button-container-color: #fff;
+  --mdc-protected-button-label-text-color: var(--color-brown);
+  --mdc-filled-button-container-color: #fff;
+  --mdc-filled-button-label-text-color: var(--color-brown);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.hero-btn-secondary {
+  --mdc-outlined-button-label-text-color: white;
+  --mdc-outlined-button-outline-color: white;
+  letter-spacing: 0.05em;
+}
+
+.hero-btn-secondary:hover {
+  --mdc-outlined-button-label-text-color: var(--color-brown);
+  background-color: white;
+}

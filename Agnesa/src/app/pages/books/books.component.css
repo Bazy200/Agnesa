@@ -1,0 +1,9 @@
+.books-grid {
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  min-height: 400px;
+}
+
+.filter-toggle-btn {
+  --mdc-outlined-button-label-text-color: var(--color-brown);
+  --mdc-outlined-button-outline-color: var(--color-brown);
+}

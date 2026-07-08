@@ -1,0 +1,25 @@
+.edit-form-card {
+  border-left: 4px solid var(--color-gold);
+  box-shadow: var(--shadow-card) !important;
+}
+
+.form-card-title {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--color-brown);
+}
+
+.title-icon {
+  color: var(--color-gold);
+}
+
+.book-cover-preview {
+  width: 100px;
+  height: 140px;
+  border: 2px dashed #ccc;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.book-cover-preview:hover {
+  border-color: var(--color-gold);
+}

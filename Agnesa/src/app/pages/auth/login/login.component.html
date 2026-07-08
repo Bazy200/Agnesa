@@ -1,0 +1,55 @@
+<app-page-banner title="Prijava" subtitle="Dobrodošli nazad u našu knjižaru" />
+
+<div class="container-lg py-5">
+  <div class="row justify-content-center">
+    <div class="col-12 col-sm-9 col-md-7 col-lg-5">
+      <div ngxScrollAnimate="fade-in-up" [aos]="0.3" class="form-card auth-card bg-white rounded-3 p-5">
+
+        <form [formGroup]="form" (ngSubmit)="onSubmit()" novalidate class="d-flex flex-column gap-1">
+
+          <mat-form-field class="w-100">
+            <mat-label>Email adresa</mat-label>
+            <input matInput type="email" formControlName="email" />
+            <mat-icon matPrefix>email</mat-icon>
+            <mat-error>
+              @if (email?.errors?.['required']) { Email je obavezan. }
+              @else if (email?.errors?.['email']) { Unesite ispravan email. }
+            </mat-error>
+          </mat-form-field>
+
+          <mat-form-field class="w-100">
+            <mat-label>Lozinka</mat-label>
+            <input matInput [type]="hidePassword() ? 'password' : 'text'" formControlName="password" />
+            <mat-icon matPrefix>lock</mat-icon>
+            <button mat-icon-button matSuffix type="button"
+              (click)="hidePassword.set(!hidePassword())">
+              <mat-icon>{{ hidePassword() ? 'visibility' : 'visibility_off' }}</mat-icon>
+            </button>
+            <mat-error>
+              @if (password?.errors?.['required']) { Lozinka je obavezna. }
+              @else if (password?.errors?.['minlength']) { Minimum 8 karaktera. }
+            </mat-error>
+          </mat-form-field>
+
+          @if (errorMessage()) {
+            <p class="text-danger small mb-1">{{ errorMessage() }}</p>
+          }
+
+          <button type="submit" mat-raised-button class="w-100 form-submit-btn fw-semibold mt-1" [disabled]="isLoading()">
+            @if (isLoading()) {
+              <mat-progress-spinner mode="indeterminate" diameter="18" class="d-inline-block spinner-white"></mat-progress-spinner>
+            } @else {
+              Prijavi se
+            }
+          </button>
+
+        </form>
+
+        <div class="form-footer text-center mt-5 pt-4">
+          <p class="text-muted small mb-0">Nemate nalog? <a routerLink="/register" class="fw-semibold">Registrujte se</a></p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>

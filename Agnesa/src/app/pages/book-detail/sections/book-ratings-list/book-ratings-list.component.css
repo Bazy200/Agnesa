@@ -1,0 +1,14 @@
+.ratings-title {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.star-icon {
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+  color: #c0c0c0;
+}
+
+.star-active {
+  color: var(--color-gold);
+}

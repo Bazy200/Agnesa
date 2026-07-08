@@ -1,0 +1,9 @@
+<div class="bd-image-col d-flex justify-content-center p-4 p-md-5 rounded-3">
+  @if (book().image) {
+    <img [src]="'books/' + book().image" [alt]="book().bookName" class="bd-cover img-fluid d-block rounded-1" />
+  } @else {
+    <div class="bd-cover-placeholder d-flex align-items-center justify-content-center rounded-3 w-100">
+      <mat-icon class="bd-placeholder-icon">menu_book</mat-icon>
+    </div>
+  }
+</div>

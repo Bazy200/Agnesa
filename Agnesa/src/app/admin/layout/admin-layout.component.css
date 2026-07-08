@@ -1,0 +1,9 @@
+.admin-sidenav {
+  width: 240px;
+  background-color: #1e2130 !important;
+  border-right: none !important;
+}
+
+.admin-content-bg {
+  background-color: #f8f6f1;
+}

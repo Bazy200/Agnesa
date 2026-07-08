@@ -1,0 +1,79 @@
+<footer class="site-footer py-5 mt-5">
+  <div class="container-lg">
+    <div class="row gy-5">
+
+      <div class="col-12 col-md-5 col-lg-4">
+        <a routerLink="/home" class="d-inline-block mb-3">
+          <img src="/novaScreenshot 2026-05-28 154512-Photoroom.png" alt="Agnesa knjižara" class="footer-logo" />
+        </a>
+        <p class="small footer-tagline">
+          Vaš pouzdani partner u pronalaženju savršene knjige. Otkrijte nove svetove kroz pisanu reč.
+        </p>
+        <div class="d-flex gap-1 mt-3">
+          <a mat-icon-button href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"
+            class="social-btn">
+            <i class="bi bi-facebook text-white"></i>
+          </a>
+          <a mat-icon-button href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"
+            class="social-btn">
+            <i class="bi bi-instagram text-white"></i>
+          </a>
+          <a mat-icon-button href="https://x.com" target="_blank" rel="noopener" aria-label="X (Twitter)"
+            class="social-btn">
+            <i class="bi bi-twitter-x text-white"></i>
+          </a>
+          <a mat-icon-button href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"
+            class="social-btn">
+            <i class="bi bi-linkedin text-white"></i>
+          </a>
+          <a mat-icon-button href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"
+            class="social-btn">
+            <i class="bi bi-youtube text-white"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3 col-lg-4">
+        <h6 class="footer-heading fw-bold text-uppercase small mb-4">Linkovi</h6>
+        <ul class="list-unstyled d-flex flex-column gap-2">
+          <li><a routerLink="/home" class="footer-link d-flex align-items-center gap-1">Početna</a></li>
+          <li><a routerLink="/knjige" class="footer-link d-flex align-items-center gap-1">Knjige</a></li>
+          <li><a routerLink="/autori" class="footer-link d-flex align-items-center gap-1">Autori</a></li>
+          <li><a routerLink="/kontakt" class="footer-link d-flex align-items-center gap-1">Kontakt</a></li>
+          <li><a routerLink="/autor-sajta" class="footer-link d-flex align-items-center gap-1">Autor sajta</a></li>
+          @if (!authService.isLoggedIn()) {
+          <li><a routerLink="/login" class="footer-link d-flex align-items-center gap-1">Prijava</a></li>
+          <li><a routerLink="/register" class="footer-link d-flex align-items-center gap-1">Registracija</a></li>
+          }
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-4">
+        <h6 class="footer-heading fw-bold text-uppercase small mb-4">Kontakt</h6>
+        <ul class="list-unstyled d-flex flex-column gap-3">
+          <li class="d-flex align-items-center gap-2 small">
+            <mat-icon class="footer-contact-icon">email</mat-icon>
+            <a href="mailto:info@agnesa.rs" class="footer-link">info&#64;agnesa.rs</a>
+          </li>
+          <li class="d-flex align-items-center gap-2 small">
+            <mat-icon class="footer-contact-icon">phone</mat-icon>
+            <a href="tel:+381600000000" class="footer-link">+381 60 000 0000</a>
+          </li>
+          <li class="d-flex align-items-center gap-2 small">
+            <mat-icon class="footer-contact-icon">location_on</mat-icon>
+            <span class="footer-muted">Beograd, Srbija</span>
+          </li>
+          <li class="d-flex align-items-center gap-2 small">
+            <mat-icon class="footer-contact-icon">schedule</mat-icon>
+            <span class="footer-muted">Pon–Sub, 9:00–20:00</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <hr class="footer-divider my-4" />
+
+    <p class="footer-muted small text-center mb-0">2026 Agnesa. Sva prava zadržana.</p>
+  </div>
+</footer>

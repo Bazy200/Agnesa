@@ -1,0 +1,28 @@
+@if (ratingsResource.value(); as ratings) {
+  @if (ratings.length > 0) {
+    <div class="pt-4 mt-4 border-top">
+      <h5 class="ratings-title fw-bold mb-3">Recenzije</h5>
+      <div class="d-flex flex-column gap-3">
+        @for (rating of ratings; track rating.id) {
+          <div class="rating-card p-3 rounded-3 bg-light">
+            <div class="d-flex align-items-center justify-content-between mb-1">
+              <span class="fw-semibold">{{ rating.userName }}</span>
+              <span class="text-muted small">{{ rating.createdAt | date:'d. MMM y.' }}</span>
+            </div>
+            <div class="d-flex align-items-center gap-1 mb-2">
+              @for (star of stars; track star) {
+                <mat-icon class="star-icon" [class.star-active]="star <= rating.value">
+                  {{ star <= rating.value ? 'star' : 'star_border' }}
+                </mat-icon>
+              }
+              <span class="text-muted small ms-1">{{ rating.value }}/5</span>
+            </div>
+            @if (rating.comment) {
+              <p class="mb-0 small">{{ rating.comment }}</p>
+            }
+          </div>
+        }
+      </div>
+    </div>
+  }
+}

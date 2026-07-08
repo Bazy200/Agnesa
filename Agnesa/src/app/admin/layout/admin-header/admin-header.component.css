@@ -1,0 +1,21 @@
+.admin-toolbar {
+  background-color: #161927 !important;
+  color: #fff !important;
+}
+
+.toolbar-brand {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.2rem;
+  letter-spacing: 0.05em;
+  color: var(--color-gold);
+}
+
+.back-btn {
+  --mdc-outlined-button-label-text-color: var(--color-gold);
+  --mdc-outlined-button-outline-color: var(--color-gold);
+  letter-spacing: 0.03em;
+}
+
+.back-btn:hover {
+  background-color: rgba(219, 195, 140, 0.12);
+}

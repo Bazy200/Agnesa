@@ -1,0 +1,55 @@
+<div class="book-card d-flex flex-column h-100 bg-white rounded-3">
+  <div class="book-image">
+    @if (imageUrl()) {
+      <img [src]="'books/' + imageUrl()" [alt]="bookName()" loading="lazy" class="w-100 h-100" />
+    } @else {
+      <div class="book-placeholder d-flex align-items-center justify-content-center w-100 h-100">
+        <mat-icon class="placeholder-icon">menu_book</mat-icon>
+      </div>
+    }
+    @if (discount() > 0) {
+      <span class="discount-badge fw-bold text-white rounded-1">-{{ discount() }}%</span>
+    }
+  </div>
+
+  <div class="book-body d-flex flex-column flex-grow-1 px-3 pb-3 pt-3">
+    @if (category()) {
+      <p class="card-genre text-uppercase small fw-semibold mb-1">{{ category() }}</p>
+    }
+
+    <h3 class="book-title fw-bold mb-1">{{ bookName() }}</h3>
+    <p class="book-author fst-italic small text-muted mb-2">{{ author() }}</p>
+
+    @if (rating(); as r) {
+      <div class="d-flex align-items-center gap-1">
+        @for (star of stars; track star) {
+          <mat-icon class="star-icon {{ star <= r ? 'text-warning' : 'text-secondary' }}">
+            {{ star <= r ? 'star' : 'star_border' }}
+          </mat-icon>
+        }
+        <span class="small text-muted">{{ r }}.0</span>
+      </div>
+    }
+
+    <div class="d-flex align-items-baseline gap-2 mt-auto pt-3 border-top flex-wrap">
+      @if (discountedPrice(); as dp) {
+        <span class="card-price fw-bold">{{ dp | currency:'RSD':'code':'1.0-2' }}</span>
+        <span class="text-muted text-decoration-line-through small">{{ price() | currency:'RSD':'code':'1.0-2' }}</span>
+      } @else {
+        <span class="card-price fw-bold">{{ price() | currency:'RSD':'code':'1.0-2' }}</span>
+      }
+    </div>
+    @if (discountName()) {
+      <div class="small text-muted mt-1">
+        <span class="fw-semibold">{{ discountName() }}</span>
+        @if (discountDateTo()) {
+          · do {{ discountDateTo() | date:'dd.MM.yyyy' }}
+        }
+      </div>
+    }
+
+    <button mat-flat-button class="btn-details w-100 mt-2 fw-bold text-uppercase text-white" [routerLink]="['/books', bookId()]">
+      Detalji
+    </button>
+  </div>
+</div>

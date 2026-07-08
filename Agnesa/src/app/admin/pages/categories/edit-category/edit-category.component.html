@@ -1,0 +1,32 @@
+<mat-card class="add-form-card">
+  <mat-card-header>
+    <mat-card-title class="form-card-title d-flex align-items-center gap-2 fs-5">
+      <mat-icon class="title-icon">edit</mat-icon>
+      Izmeni kategoriju
+    </mat-card-title>
+  </mat-card-header>
+  <mat-divider></mat-divider>
+
+  <mat-card-content class="pt-4">
+    <form [formGroup]="form" (ngSubmit)="onSubmit()">
+      <div class="row g-3">
+        <div class="col-12 col-md-6">
+          <mat-form-field appearance="outline" class="w-100">
+            <mat-label>Naziv kategorije</mat-label>
+            <input matInput formControlName="name">
+            <mat-icon matPrefix>category</mat-icon>
+            <mat-error>{{ errorFor('name', 'Naziv je obavezan') }}</mat-error>
+          </mat-form-field>
+        </div>
+      </div>
+
+      <div class="d-flex justify-content-end gap-2 mt-2">
+        <button type="button" mat-stroked-button (click)="onCancel()">Otkaži</button>
+        <button type="submit" mat-raised-button [disabled]="isLoading()">
+          <mat-icon>save</mat-icon>
+          Sačuvaj izmene
+        </button>
+      </div>
+    </form>
+  </mat-card-content>
+</mat-card>

@@ -1,0 +1,25 @@
+.add-form-card {
+  border-left: 4px solid var(--color-gold);
+  box-shadow: var(--shadow-card) !important;
+}
+
+.form-card-title {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--color-brown);
+}
+
+.title-icon {
+  color: var(--color-gold);
+}
+
+.author-photo-preview {
+  width: 100px;
+  height: 120px;
+  border: 2px dashed #ccc;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.author-photo-preview:hover {
+  border-color: var(--color-gold);
+}

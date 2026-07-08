@@ -1,0 +1,30 @@
+.filter-sidebar {
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: var(--shadow-card);
+  padding: 20px;
+}
+
+.sidebar-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.15rem;
+  color: var(--color-brown);
+  letter-spacing: 0.08em;
+}
+
+.panel-title {
+  font-size: 0.68rem;
+  color: var(--color-brown);
+  letter-spacing: 0.1em;
+}
+
+.reset-btn {
+  --mdc-text-button-label-text-color: var(--color-tan);
+  min-width: unset;
+}
+
+.apply-btn {
+  --mdc-filled-button-container-color: var(--color-gold);
+  --mdc-filled-button-label-text-color: #fff;
+  letter-spacing: 0.05em;
+}
+

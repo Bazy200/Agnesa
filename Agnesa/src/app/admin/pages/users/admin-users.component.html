@@ -1,0 +1,16 @@
+<div class="d-flex justify-content-between align-items-center mb-4">
+  <h4 class="fw-bold mb-0">Korisnici</h4>
+  <mat-form-field appearance="outline" class="search-field">
+    <mat-label>Pretraga</mat-label>
+    <input matInput (input)="onSearch($any($event.target).value)" placeholder="Ime, prezime, email...">
+    <mat-icon matSuffix>search</mat-icon>
+  </mat-form-field>
+</div>
+
+<app-admin-table
+  [columns]="columns"
+  [data]="tableData()"
+  [loading]="usersResource.isLoading()"
+  [perPage]="8"
+  [pageSizeOptions]="[5, 8, 25]">
+</app-admin-table>

@@ -1,0 +1,59 @@
+<p class="bd-category text-uppercase small fw-semibold mb-1">{{ book().category }}</p>
+<h1 class="bd-title fw-bold mb-1">{{ book().bookName }}</h1>
+<p class="fst-italic text-muted mb-3">{{ book().author }}</p>
+
+@if (book().rating; as r) {
+  <div class="d-flex align-items-center gap-2 mb-4">
+    @for (star of stars; track star) {
+      <mat-icon class="bd-star {{ star <= r ? 'bd-star--on' : 'bd-star--off' }}">
+        {{ star <= r ? 'star' : 'star_border' }}
+      </mat-icon>
+    }
+    <span class="small text-muted">{{ r }}.0 / 5</span>
+  </div>
+}
+
+<p class="bd-desc mb-4">{{ book().description }}</p>
+
+<dl class="mb-4">
+  <div class="d-flex justify-content-between border-bottom py-2">
+    <dt class="bd-meta-label text-uppercase small fw-semibold">ISBN</dt>
+    <dd class="small text-dark mb-0">{{ book().isbn }}</dd>
+  </div>
+  <div class="d-flex justify-content-between border-bottom py-2">
+    <dt class="bd-meta-label text-uppercase small fw-semibold">Broj strana</dt>
+    <dd class="small text-dark mb-0">{{ book().numberOfPages }}</dd>
+  </div>
+  <div class="d-flex justify-content-between border-bottom py-2">
+    <dt class="bd-meta-label text-uppercase small fw-semibold">Godina izdanja</dt>
+    <dd class="small text-dark mb-0">{{ book().publicationYear }}</dd>
+  </div>
+  <div class="d-flex justify-content-between border-bottom py-2">
+    <dt class="bd-meta-label text-uppercase small fw-semibold">Šifra artikla</dt>
+    <dd class="small text-dark mb-0">{{ book().articleCode }}</dd>
+  </div>
+  <div class="d-flex justify-content-between py-2">
+    <dt class="bd-meta-label text-uppercase small fw-semibold">Izdavač</dt>
+    <dd class="small text-dark mb-0">{{ book().publisher }}</dd>
+  </div>
+</dl>
+
+<div class="pt-3 border-top">
+  @if (book().discount > 0) {
+    <div class="d-flex align-items-baseline gap-2 flex-wrap">
+      <span class="bd-price fw-bold">{{ discountedPrice() | currency:'RSD':'code':'1.0-2' }}</span>
+      <span class="text-muted text-decoration-line-through">{{ book().price | currency:'RSD':'code':'1.0-2' }}</span>
+      <span class="bd-discount-badge fw-bold text-white rounded-1">-{{ book().discount }}%</span>
+    </div>
+    @if (book().discountName) {
+      <div class="small text-muted mt-1">
+        <span class="fw-semibold">{{ book().discountName }}</span>
+        @if (book().discountDateTo) {
+          · važi do {{ book().discountDateTo | date:'dd.MM.yyyy' }}
+        }
+      </div>
+    }
+  } @else {
+    <span class="bd-price fw-bold">{{ book().price | currency:'RSD':'code':'1.0-2' }}</span>
+  }
+</div>

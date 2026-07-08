@@ -1,0 +1,56 @@
+<div class="pt-4 mt-4 border-top">
+  <h5 class="rating-title fw-bold mb-3">Vaša recenzija</h5>
+
+  @if (submitted()) {
+    <div class="d-flex align-items-center gap-2 text-success">
+      <mat-icon>check_circle</mat-icon>
+      <span>Hvala na recenziji!</span>
+    </div>
+  } @else if (userHasRated()) {
+    <div class="d-flex align-items-center gap-2 text-muted">
+      <mat-icon>rate_review</mat-icon>
+      <span>Već ste ocenili ovu knjigu.</span>
+    </div>
+  } @else if (!userBoughtBook()) {
+    <div class="d-flex align-items-center gap-2 text-muted">
+      <mat-icon>info</mat-icon>
+      <span>Da biste ostavili recenziju morate da kupite knjigu</span>
+    </div>
+  } @else {
+    <form [formGroup]="form" (ngSubmit)="onSubmit()">
+
+      <div class="d-flex align-items-center gap-1 mb-3">
+        @for (star of stars; track star) {
+          <button type="button" mat-icon-button class="star-btn"
+                  (click)="selectStar(star)"
+                  (mouseenter)="hoverValue.set(star)"
+                  (mouseleave)="hoverValue.set(0)"
+                  [attr.aria-label]="'Ocena ' + star">
+            <mat-icon class="star-icon" [class.star-active]="star <= (hoverValue() || selectedValue())">
+              {{ star <= (hoverValue() || selectedValue()) ? 'star' : 'star_border' }}
+            </mat-icon>
+          </button>
+        }
+        @if (selectedValue() > 0) {
+          <span class="text-muted small ms-2">{{ selectedValue() }}/5</span>
+        }
+      </div>
+
+      <mat-form-field appearance="outline" class="w-100">
+        <mat-label>Komentar (opciono)</mat-label>
+        <textarea matInput formControlName="comment" rows="3" maxlength="500"
+                  placeholder="Podelite utiske o knjizi..."></textarea>
+        <mat-hint align="end">{{ form.controls.comment.value.length }}/500</mat-hint>
+        <mat-error>Komentar ne sme biti duži od 500 karaktera</mat-error>
+      </mat-form-field>
+
+      <div class="d-flex mt-2">
+        <button type="submit" mat-raised-button
+                [disabled]="selectedValue() === 0 || isSubmitting()">
+          <mat-icon>send</mat-icon>
+          Pošalji recenziju
+        </button>
+      </div>
+    </form>
+  }
+</div>

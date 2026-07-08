@@ -1,0 +1,7 @@
+.info-title {
+  color: var(--color-brown);
+}
+
+a:hover {
+  text-decoration: underline;
+}

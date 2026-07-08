@@ -1,0 +1,42 @@
+<nav class="d-flex flex-column py-2">
+  <a class="sidenav-link d-flex align-items-center gap-2 px-4 py-2 small text-decoration-none"
+     routerLink="/admin/books" routerLinkActive="sidenav-link--active"
+     (click)="isMobile() && linkClicked.emit()">
+    <mat-icon>menu_book</mat-icon><span>Knjige</span>
+  </a>
+  <a class="sidenav-link d-flex align-items-center gap-2 px-4 py-2 small text-decoration-none"
+     routerLink="/admin/authors" routerLinkActive="sidenav-link--active"
+     (click)="isMobile() && linkClicked.emit()">
+    <mat-icon>person</mat-icon><span>Autori</span>
+  </a>
+  <a class="sidenav-link d-flex align-items-center gap-2 px-4 py-2 small text-decoration-none"
+     routerLink="/admin/publishers" routerLinkActive="sidenav-link--active"
+     (click)="isMobile() && linkClicked.emit()">
+    <mat-icon>business</mat-icon><span>Izdavači</span>
+  </a>
+  <a class="sidenav-link d-flex align-items-center gap-2 px-4 py-2 small text-decoration-none"
+     routerLink="/admin/categories" routerLinkActive="sidenav-link--active"
+     (click)="isMobile() && linkClicked.emit()">
+    <mat-icon>category</mat-icon><span>Kategorije</span>
+  </a>
+  <a class="sidenav-link d-flex align-items-center gap-2 px-4 py-2 small text-decoration-none"
+     routerLink="/admin/discounts" routerLinkActive="sidenav-link--active"
+     (click)="isMobile() && linkClicked.emit()">
+    <mat-icon>local_offer</mat-icon><span>Popusti</span>
+  </a>
+  <a class="sidenav-link d-flex align-items-center gap-2 px-4 py-2 small text-decoration-none"
+     routerLink="/admin/orders" routerLinkActive="sidenav-link--active"
+     (click)="isMobile() && linkClicked.emit()">
+    <mat-icon>shopping_cart</mat-icon><span>Porudžbine</span>
+  </a>
+  <a class="sidenav-link d-flex align-items-center gap-2 px-4 py-2 small text-decoration-none"
+     routerLink="/admin/users" routerLinkActive="sidenav-link--active"
+     (click)="isMobile() && linkClicked.emit()">
+    <mat-icon>people</mat-icon><span>Korisnici</span>
+  </a>
+  <a class="sidenav-link d-flex align-items-center gap-2 px-4 py-2 small text-decoration-none"
+     routerLink="/admin/audit-log" routerLinkActive="sidenav-link--active"
+     (click)="isMobile() && linkClicked.emit()">
+    <mat-icon>history</mat-icon><span>Audit Log</span>
+  </a>
+</nav>

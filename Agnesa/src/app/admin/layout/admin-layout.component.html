@@ -1,0 +1,24 @@
+<div class="d-flex flex-column vh-100">
+
+  <app-admin-header [isMobile]="isMobile()" (toggleSidenav)="sidenav.toggle()"></app-admin-header>
+
+  <mat-sidenav-container class="flex-grow-1">
+
+    <mat-sidenav
+      #sidenav
+      class="admin-sidenav"
+      [mode]="isMobile() ? 'over' : 'side'"
+      [opened]="!isMobile()">
+      <app-admin-sidenav [isMobile]="isMobile()" (linkClicked)="sidenav.close()"></app-admin-sidenav>
+    </mat-sidenav>
+
+    <mat-sidenav-content class="admin-content-bg">
+      <main class="p-4">
+        <router-outlet />
+      </main>
+      <app-admin-footer></app-admin-footer>
+    </mat-sidenav-content>
+
+  </mat-sidenav-container>
+
+</div>

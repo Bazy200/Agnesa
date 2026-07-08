@@ -1,0 +1,92 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark header-nav py-2">
+  <div class="container-lg">
+    <a class="navbar-brand fw-bold" routerLink="/home" (click)="closeMenu()">
+      <img src="/novaScreenshot 2026-05-28 154512-Photoroom.png" alt="Knjižara Logo" class="img-fluid" />
+    </a>
+    <button
+      mat-icon-button
+      class="navbar-toggler-material d-lg-none"
+      type="button"
+      (click)="toggleMenu()"
+      [attr.aria-expanded]="isMenuOpen()"
+    >
+      <mat-icon>{{ isMenuOpen() ? 'close' : 'menu' }}</mat-icon>
+    </button>
+    <div class="collapse navbar-collapse mt-lg-0 mt-3" [class.show]="isMenuOpen()">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-2">
+        <li class="nav-item">
+          <a class="nav-link px-2 py-1" routerLink="/home" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" (click)="closeMenu()">
+            Početna
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link px-2 py-1" routerLink="/books" routerLinkActive="active" (click)="closeMenu()">
+            Knjige
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link px-2 py-1" routerLink="/authors" routerLinkActive="active" (click)="closeMenu()">
+            Autori
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link px-2 py-1" routerLink="/contact" routerLinkActive="active" (click)="closeMenu()">
+            Kontakt
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link px-2 py-1" routerLink="/author" routerLinkActive="active" (click)="closeMenu()">
+            Autor sajta
+          </a>
+        </li>
+        <li class="nav-item d-lg-none">
+          <hr class="dropdown-divider" />
+        </li>
+        @if (authService.isLoggedIn()) {
+          <li class="nav-item">
+            <button mat-icon-button routerLink="/cart" routerLinkActive="active" (click)="closeMenu()" class="cart-btn"
+              [matBadge]="cartService.totalItems()" [matBadgeHidden]="cartService.totalItems() === 0" matBadgeColor="warn" matTooltip="Korpa">
+              <mat-icon>shopping_cart</mat-icon>
+            </button>
+          </li>
+          <li class="nav-item">
+            <button mat-icon-button [matMenuTriggerFor]="userMenu" class="cart-btn" matTooltip="Moj nalog">
+              <mat-icon>account_circle</mat-icon>
+            </button>
+            <mat-menu #userMenu="matMenu">
+              <button mat-menu-item routerLink="/profile" (click)="closeMenu()">
+                <mat-icon>person</mat-icon>
+                Profil
+              </button>
+              @if (authService.isAdmin()) {
+                <button mat-menu-item routerLink="/admin" (click)="closeMenu()">
+                  <mat-icon>admin_panel_settings</mat-icon>
+                  Admin panel
+                </button>
+              }
+            </mat-menu>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <button mat-stroked-button class="nav-auth-btn" (click)="logout()">
+              <mat-icon>logout</mat-icon>
+              Odjava
+            </button>
+          </li>
+        } @else {
+          <li class="nav-item ms-lg-2">
+            <button mat-stroked-button class="nav-auth-btn" routerLink="/login" routerLinkActive="nav-auth-btn--active" (click)="closeMenu()">
+              <mat-icon>login</mat-icon>
+              Prijava
+            </button>
+          </li>
+          <li class="nav-item">
+            <button mat-raised-button class="nav-register-mat-btn" routerLink="/register" (click)="closeMenu()">
+              <mat-icon>person_add</mat-icon>
+              Registracija
+            </button>
+          </li>
+        }
+      </ul>
+    </div>
+  </div>
+</nav>

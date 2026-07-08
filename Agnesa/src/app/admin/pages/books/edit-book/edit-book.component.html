@@ -1,0 +1,173 @@
+<mat-card class="edit-form-card">
+  <mat-card-header>
+    <mat-card-title class="form-card-title d-flex align-items-center gap-2 fs-5">
+      <mat-icon class="title-icon">menu_book</mat-icon>
+      Izmeni knjigu
+    </mat-card-title>
+  </mat-card-header>
+  <mat-divider></mat-divider>
+
+  <mat-card-content class="pt-4">
+    @if (bookResource.isLoading()) {
+      <div class="d-flex justify-content-center py-5">
+        <mat-spinner diameter="48" />
+      </div>
+    } @else {
+      <form [formGroup]="form" (ngSubmit)="onSubmit()">
+        <div class="row g-3">
+
+          <div class="col-12 col-md-6">
+            <mat-form-field appearance="outline" class="w-100">
+              <mat-label>Naslov knjige</mat-label>
+              <input matInput formControlName="name">
+              <mat-icon matPrefix>title</mat-icon>
+              <mat-error>{{ errorFor('name', 'Naslov je obavezan') }}</mat-error>
+            </mat-form-field>
+          </div>
+
+          <div class="col-12 col-md-3">
+            <mat-form-field appearance="outline" class="w-100">
+              <mat-label>Šifra artikla</mat-label>
+              <input matInput formControlName="articleCode">
+              <mat-error>{{ errorFor('articleCode', 'Šifra je obavezna') }}</mat-error>
+            </mat-form-field>
+          </div>
+
+          <div class="col-12 col-md-3">
+            <mat-form-field appearance="outline" class="w-100">
+              <mat-label>ISBN</mat-label>
+              <input matInput formControlName="isbn">
+              <mat-error>{{ errorFor('isbn', 'ISBN je obavezan') }}</mat-error>
+            </mat-form-field>
+          </div>
+
+          <div class="col-12">
+            <mat-form-field appearance="outline" class="w-100">
+              <mat-label>Opis</mat-label>
+              <textarea matInput formControlName="description" rows="3"></textarea>
+              <mat-error>{{ errorFor('description', 'Opis je obavezan') }}</mat-error>
+            </mat-form-field>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <mat-form-field appearance="outline" class="w-100">
+              <mat-label>Autor</mat-label>
+              <mat-select formControlName="authorId">
+                @for (a of authors(); track a.id) {
+                  <mat-option [value]="a.id">{{ a.firstName }} {{ a.lastName }}</mat-option>
+                }
+              </mat-select>
+              <mat-icon matPrefix>person</mat-icon>
+              <mat-error>{{ errorFor('authorId', 'Autor je obavezan') }}</mat-error>
+            </mat-form-field>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <mat-form-field appearance="outline" class="w-100">
+              <mat-label>Izdavač</mat-label>
+              <mat-select formControlName="publisherId">
+                @for (p of publishers(); track p.id) {
+                  <mat-option [value]="p.id">{{ p.name }}</mat-option>
+                }
+              </mat-select>
+              <mat-icon matPrefix>business</mat-icon>
+              <mat-error>{{ errorFor('publisherId', 'Izdavač je obavezan') }}</mat-error>
+            </mat-form-field>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <mat-form-field appearance="outline" class="w-100">
+              <mat-label>Kategorija</mat-label>
+              <mat-select formControlName="categoryId">
+                @for (c of categories(); track c.id) {
+                  <mat-option [value]="c.id">{{ c.name }}</mat-option>
+                }
+              </mat-select>
+              <mat-icon matPrefix>category</mat-icon>
+              <mat-error>{{ errorFor('categoryId', 'Kategorija je obavezna') }}</mat-error>
+            </mat-form-field>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <mat-form-field appearance="outline" class="w-100">
+              <mat-label>Cena (RSD)</mat-label>
+              <input matInput type="number" formControlName="price" min="0">
+              <mat-icon matPrefix>payments</mat-icon>
+              <mat-error>{{ errorFor('price', 'Cena je obavezna') }}</mat-error>
+            </mat-form-field>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <mat-form-field appearance="outline" class="w-100">
+              <mat-label>Broj strana</mat-label>
+              <input matInput type="number" formControlName="numberOfPages" min="1">
+              <mat-error>{{ errorFor('numberOfPages', 'Unesite broj strana') }}</mat-error>
+            </mat-form-field>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <mat-form-field appearance="outline" class="w-100">
+              <mat-label>Godina izdanja</mat-label>
+              <input matInput type="number" formControlName="publicationYear">
+              <mat-error>{{ errorFor('publicationYear', 'Unesite godinu izdanja') }}</mat-error>
+            </mat-form-field>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <mat-form-field appearance="outline" class="w-100">
+              <mat-label>Količina na stanju</mat-label>
+              <input matInput type="number" formControlName="quantity" min="1">
+              <mat-error>{{ errorFor('quantity', 'Količina mora biti veća od 0') }}</mat-error>
+            </mat-form-field>
+          </div>
+
+          <div class="col-12">
+            <p class="mb-2 text-muted small">Naslovna slika</p>
+            <div class="d-flex align-items-end gap-3">
+
+              <div class="book-cover-preview d-flex align-items-center justify-content-center overflow-hidden rounded-3 position-relative flex-shrink-0"
+                   (click)="fileInput.click()">
+                @if (isUploading()) {
+                  <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center bg-white bg-opacity-75">
+                    <mat-spinner diameter="36" />
+                  </div>
+                }
+                @if (imagePreview(); as preview) {
+                  <img [src]="preview" class="w-100 h-100 object-fit-cover" alt="Naslovna slika">
+                } @else {
+                  <div class="d-flex flex-column align-items-center gap-1 text-secondary">
+                    <mat-icon>image</mat-icon>
+                    <span class="small">Izaberi</span>
+                  </div>
+                }
+              </div>
+
+              <div class="d-flex flex-column gap-2">
+                <button type="button" mat-stroked-button (click)="fileInput.click()" [disabled]="isUploading()">
+                  <mat-icon>upload</mat-icon>
+                  {{ imagePreview() ? 'Promeni sliku' : 'Otpremi sliku' }}
+                </button>
+                @if (imagePreview()) {
+                  <button type="button" mat-stroked-button color="warn" (click)="clearImage()">
+                    <mat-icon>delete</mat-icon>
+                    Ukloni sliku
+                  </button>
+                }
+              </div>
+
+            </div>
+            <input #fileInput type="file" accept="image/png,image/jpeg,image/jpg,image/webp" class="d-none"
+                   (change)="onFileSelected($event)"/>
+          </div>
+        </div>
+        <div class="d-flex justify-content-end gap-2 mt-4">
+          <button type="button" mat-stroked-button (click)="onCancel()">Otkaži</button>
+          <button type="submit" mat-raised-button [disabled]="isLoading() || isUploading()">
+            <mat-icon>save</mat-icon>
+            Sačuvaj izmene
+          </button>
+        </div>
+      </form>
+    }
+  </mat-card-content>
+</mat-card>

@@ -1,0 +1,120 @@
+<mat-card class="add-form-card">
+  <mat-card-header>
+    <mat-card-title class="form-card-title d-flex align-items-center gap-2 fs-5">
+      <mat-icon class="title-icon">edit</mat-icon>
+      Izmeni autora
+    </mat-card-title>
+  </mat-card-header>
+  <mat-divider></mat-divider>
+
+  <mat-card-content class="pt-4">
+    @if (authorResource.isLoading()) {
+      <div class="d-flex justify-content-center py-5">
+        <mat-spinner diameter="48" />
+      </div>
+    } @else {
+    <form [formGroup]="form" (ngSubmit)="onSubmit()">
+      <div class="row g-3">
+
+        <div class="col-12 col-md-6">
+          <mat-form-field appearance="outline" class="w-100">
+            <mat-label>Ime</mat-label>
+            <input matInput formControlName="firstName">
+            <mat-icon matPrefix>person</mat-icon>
+            <mat-error>{{ errorFor('firstName', 'Ime je obavezno') }}</mat-error>
+          </mat-form-field>
+        </div>
+
+        <div class="col-12 col-md-6">
+          <mat-form-field appearance="outline" class="w-100">
+            <mat-label>Prezime</mat-label>
+            <input matInput formControlName="lastName">
+            <mat-error>{{ errorFor('lastName', 'Prezime je obavezno') }}</mat-error>
+          </mat-form-field>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <mat-form-field appearance="outline" class="w-100">
+            <mat-label>Godina rođenja</mat-label>
+            <input matInput type="number" formControlName="birthYear">
+            <mat-icon matPrefix>cake</mat-icon>
+            <mat-error>{{ errorFor('birthYear', 'Godina rođenja je obavezna') }}</mat-error>
+          </mat-form-field>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <mat-form-field appearance="outline" class="w-100">
+            <mat-label>Godina smrti (opciono)</mat-label>
+            <input matInput type="number" formControlName="deathYear">
+          </mat-form-field>
+        </div>
+
+        <div class="col-12 col-md-4">
+          <mat-form-field appearance="outline" class="w-100">
+            <mat-label>Nacionalnost</mat-label>
+            <input matInput formControlName="nationality">
+            <mat-icon matPrefix>flag</mat-icon>
+          </mat-form-field>
+        </div>
+
+        <div class="col-12">
+          <mat-form-field appearance="outline" class="w-100">
+            <mat-label>Biografija</mat-label>
+            <textarea matInput formControlName="biography" rows="4"></textarea>
+            <mat-error>{{ errorFor('biography', 'Biografija je obavezna') }}</mat-error>
+          </mat-form-field>
+        </div>
+
+        <div class="col-12">
+          <p class="mb-2 text-muted small">Fotografija autora</p>
+          <div class="d-flex align-items-end gap-3">
+
+            <div class="author-photo-preview d-flex align-items-center justify-content-center overflow-hidden rounded-3 position-relative flex-shrink-0"
+                 (click)="fileInput.click()">
+              @if (isUploading()) {
+                <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center bg-white bg-opacity-75">
+                  <mat-spinner diameter="36" />
+                </div>
+              }
+              @if (imagePreview(); as preview) {
+                <img [src]="preview" class="w-100 h-100 object-fit-cover" alt="Fotografija autora">
+              } @else {
+                <div class="d-flex flex-column align-items-center gap-1 text-secondary">
+                  <mat-icon>person</mat-icon>
+                  <span class="small">Izaberi</span>
+                </div>
+              }
+            </div>
+
+            <div class="d-flex flex-column gap-2">
+              <button type="button" mat-stroked-button (click)="fileInput.click()" [disabled]="isUploading()">
+                <mat-icon>upload</mat-icon>
+                {{ imagePreview() ? 'Promeni fotografiju' : 'Otpremi fotografiju' }}
+              </button>
+              @if (imagePreview()) {
+                <button type="button" mat-stroked-button color="warn" (click)="clearImage()">
+                  <mat-icon>delete</mat-icon>
+                  Ukloni fotografiju
+                </button>
+              }
+              <span class="text-muted small">PNG ili JPG</span>
+            </div>
+
+          </div>
+          <input #fileInput type="file" accept="image/png,image/jpeg,image/jpg,image/webp" class="d-none"
+                 (change)="onFileSelected($event)">
+        </div>
+
+      </div>
+
+      <div class="d-flex justify-content-end gap-2 mt-4">
+        <button type="button" mat-stroked-button (click)="onCancel()">Otkaži</button>
+        <button type="submit" mat-raised-button [disabled]="isLoading() || isUploading()">
+          <mat-icon>save</mat-icon>
+          Sačuvaj izmene
+        </button>
+      </div>
+    </form>
+    }
+  </mat-card-content>
+</mat-card>

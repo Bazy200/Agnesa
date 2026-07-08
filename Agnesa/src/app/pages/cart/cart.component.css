@@ -1,0 +1,23 @@
+.empty-cart-icon {
+  font-size: 80px;
+  width: 80px;
+  height: 80px;
+  color: var(--color-tan);
+}
+
+.cart-item-img {
+  width: 80px;
+  height: 110px;
+}
+
+.price-gold {
+  color: var(--color-brown);
+}
+
+.checkout-btn {
+  width: 30%;
+}
+
+.order-summary-title {
+  letter-spacing: 0.1em;
+}

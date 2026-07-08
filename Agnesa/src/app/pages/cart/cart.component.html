@@ -1,0 +1,59 @@
+<div class="container py-5" ngxScrollAnimate="fade-in-up" [aos]="0.3">
+  <h4 class="fw-bold mb-4">Vaša korpa</h4>
+
+  @if (cartService.isLoading()) {
+    <div class="d-flex justify-content-center py-5">
+      <mat-spinner />
+    </div>
+  } @else if (cartService.items().length === 0) {
+    <div class="d-flex flex-column align-items-center justify-content-center py-5 text-center gap-3">
+      <h5 class="fw-bold mb-1">Vaša korpa je prazna</h5>
+      <p class="text-muted">Dodajte knjige u korpu i one će se ovde prikazati.</p>
+      <a mat-raised-button routerLink="/books">
+        Pregledaj knjige
+      </a>
+    </div>
+  } @else {
+    <div class="d-flex flex-column gap-3 mb-3">
+      @for (item of cartService.items(); track item.id) {
+        <div class="d-flex align-items-center gap-3 p-3 border rounded bg-white">
+          <img [src]="item.image ? 'books/' + item.image : ''" [alt]="item.bookName" class="cart-item-img rounded object-fit-cover flex-shrink-0" />
+
+          <div class="flex-grow-1 min-w-0">
+            <h6 class="fw-bold mb-0">{{ item.bookName }}</h6>
+          </div>
+
+          <div class="d-flex align-items-center">
+            <button mat-icon-button (click)="onUpdateQuantity(item, -1)" [disabled]="item.quantity <= 1 || updatingItemId() === item.id">
+              <mat-icon class="text-danger">remove</mat-icon>
+            </button>
+            <span class="fw-bold px-1">{{ item.quantity }}</span>
+            <button mat-icon-button (click)="onUpdateQuantity(item, 1)" [disabled]="updatingItemId() === item.id">
+              <mat-icon class="text-success">add</mat-icon>
+            </button>
+          </div>
+
+          <span class="fw-bold price-gold text-nowrap">{{ item.price * item.quantity | currency:'RSD':'code':'1.0-2' }}</span>
+
+          <button mat-icon-button color="warn" (click)="onRemoveItem(item)" [disabled]="removingItemId() === item.id" matTooltip="Ukloni">
+            <mat-icon>delete_outline</mat-icon>
+          </button>
+        </div>
+      }
+    </div>
+
+    <div class="d-flex justify-content-end mb-4">
+      <button mat-button color="warn" (click)="onClearCart()" [disabled]="isClearingCart()">
+        <mat-icon>remove_shopping_cart</mat-icon>
+        Isprazni korpu
+      </button>
+    </div>
+
+    <div class="d-flex justify-content-center">
+      <button mat-raised-button class="checkout-btn py-2" (click)="onCheckout()" [disabled]="isCheckingOut() || cartService.items().length === 0">
+        <mat-icon>shopping_bag</mat-icon>
+        Naruči
+      </button>
+    </div>
+  }
+</div>

@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /cart
+Disallow: /profile
+Disallow: /login
+Disallow: /register
+
+Sitemap: http://localhost:4200/sitemap.xml

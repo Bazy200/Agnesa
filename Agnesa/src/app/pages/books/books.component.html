@@ -1,0 +1,51 @@
+<app-page-banner title="Naše knjige" subtitle="Pronađite savršenu knjigu za vas" />
+
+<div class="container-lg py-5">
+
+  <button mat-stroked-button class="filter-toggle-btn d-lg-none w-100 mb-4" (click)="sidebarOpen.set(!sidebarOpen())">
+    <mat-icon>filter_list</mat-icon>
+    {{ sidebarOpen() ? 'Sakrij filtere' : 'Prikaži filtere' }}
+  </button>
+
+  <div class="row g-4 align-items-start">
+
+    <div class="col-12 col-lg-3" [class.d-none]="!sidebarOpen()" [class.d-lg-block]="true">
+      <app-filter-sidebar (filterApplied)="onFilterApplied($event)" />
+    </div>
+
+    <div class="col-12 col-lg-9">
+
+      <div ngxScrollAnimate="fade-in-up" [aos]="0.3">
+        <div class="books-grid d-grid gap-4 gap-md-5">
+          @if (booksResource.isLoading()) {
+            <div class="loading-container d-flex justify-content-center align-items-center">
+              <mat-spinner diameter="60"></mat-spinner>
+            </div>
+          } @else if ((booksResource.value()?.items?.length ?? 0) === 0) {
+            <p class="text-muted text-center py-5">Nema knjiga za zadati filter.</p>
+          } @else {
+            @for (book of booksResource.value()!.items; track book.id) {
+              <app-book-card [bookId]="book.id" [bookName]="book.bookName" [author]="book.author" [price]="book.price"
+                [rating]="book.rating" [category]="book.category" [imageUrl]="book.image" [discount]="book.discount"
+                [discountName]="book.discountName ?? null" [discountDateTo]="book.discountDateTo ?? null" />
+            }
+          }
+        </div>
+
+        @if (!booksResource.isLoading()) {
+          <mat-paginator
+            [length]="totalCount()"
+            [pageSize]="activeFilter().perPage"
+            [pageIndex]="activeFilter().page - 1"
+            [pageSizeOptions]="[5, 10, 15]"
+            showFirstLastButtons
+            (page)="onPageChange($event)"
+            class="mt-5">
+          </mat-paginator>
+        }
+      </div>
+
+    </div>
+
+  </div>
+</div>

@@ -1,0 +1,54 @@
+.header-nav {
+  background-color: var(--color-brown) !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand img {
+  max-height: 50px;
+  width: auto;
+}
+
+.nav-link {
+  color: rgba(255, 255, 255, 0.85) !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--color-gold) !important;
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.nav-link.active {
+  color: var(--color-gold) !important;
+  background-color: rgba(0, 0, 0, 0.15);
+}
+
+.navbar-toggler-material {
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+
+/* Outlined dugme za Prijava / Odjava */
+.nav-auth-btn {
+  --mdc-outlined-button-label-text-color: rgba(255, 255, 255, 0.85);
+  --mdc-outlined-button-outline-color: rgba(255, 255, 255, 0.5);
+  background-color: transparent;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+}
+
+.nav-auth-btn:hover,
+.nav-auth-btn--active {
+  --mdc-outlined-button-label-text-color: var(--color-gold);
+  --mdc-outlined-button-outline-color: var(--color-gold);
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Filled dugme za Registracija */
+.nav-register-mat-btn {
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+}
+
+.cart-btn {
+  color: rgba(255, 255, 255, 0.85);
+}

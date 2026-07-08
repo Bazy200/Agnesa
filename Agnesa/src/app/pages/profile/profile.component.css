@@ -1,0 +1,4 @@
+.status-chip {
+  --mdc-chip-label-text-color: white;
+  background-color: var(--color-brown);
+}

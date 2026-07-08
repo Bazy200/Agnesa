@@ -1,0 +1,76 @@
+<div class="bg-white rounded shadow-sm overflow-hidden">
+  @if (loading()) {
+    <div class="d-flex justify-content-center py-5">
+      <mat-spinner diameter="40"></mat-spinner>
+    </div>
+  }
+
+  <div class="table-responsive" [class.d-none]="loading()">
+    <table mat-table [dataSource]="data()" matSort (matSortChange)="sortChanged.emit($event)" class="w-100">
+
+      @for (col of columns(); track col.key) {
+        <ng-container [matColumnDef]="col.key">
+          <th mat-header-cell *matHeaderCellDef mat-sort-header [disabled]="!col.sortable" class="fw-semibold">
+            {{ col.label }}
+          </th>
+          <td mat-cell *matCellDef="let row">
+            @switch (col.type) {
+              @case ('id') {
+                <span class="text-muted small">{{ row[col.key] }}</span>
+              }
+              @case ('bold') {
+                <span class="fw-semibold">{{ row[col.key] }}</span>
+              }
+              @case ('muted') {
+                <span class="small text-muted">{{ row[col.key] }}</span>
+              }
+              @case ('badge') {
+                @if (row[col.key]) {
+                  <span class="badge text-bg-success">{{ row[col.key] }}</span>
+                } @else {
+                  <span class="text-muted small">—</span>
+                }
+              }
+              @default {
+                {{ row[col.key] }}
+              }
+            }
+          </td>
+        </ng-container>
+      }
+
+      @if (actions().length) {
+        <ng-container matColumnDef="actions">
+          <th mat-header-cell *matHeaderCellDef class="fw-semibold">Akcije</th>
+          <td mat-cell *matCellDef="let row">
+            @for (action of actions(); track action.event) {
+              @if (action.link) {
+                <a mat-icon-button [matTooltip]="action.tooltip"
+                   [routerLink]="action.link.replace('{id}', row['id']?.toString() ?? '')">
+                  <mat-icon [ngClass]="action.cssClass">{{ action.icon }}</mat-icon>
+                </a>
+              } @else {
+                <button mat-icon-button [matTooltip]="action.tooltip"
+                        (click)="actionClicked.emit({ event: action.event, row: row })">
+                  <mat-icon [ngClass]="action.cssClass">{{ action.icon }}</mat-icon>
+                </button>
+              }
+            }
+          </td>
+        </ng-container>
+      }
+
+      <tr mat-header-row *matHeaderRowDef="displayedColumns(); sticky: true"></tr>
+      <tr mat-row *matRowDef="let row; columns: displayedColumns()"></tr>
+    </table>
+  </div>
+
+  <mat-paginator
+    [length]="totalCount()"
+    [pageSize]="perPage()"
+    [pageIndex]="page() - 1"
+    [pageSizeOptions]="pageSizeOptions()"
+    (page)="pageChanged.emit($event)"
+    showFirstLastButtons>
+  </mat-paginator>
+</div>

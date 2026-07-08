@@ -1,0 +1,48 @@
+@if (pageData$ | async; as state) {
+  @if (state.loading) {
+    <div class="d-flex justify-content-center align-items-center py-5">
+      <mat-spinner />
+    </div>
+  } @else if (state.book; as book) {
+
+    <app-page-banner [title]="book.bookName" [subtitle]="book.author" />
+
+    <div ngxScrollAnimate="fade-in-up" [aos]="0.3" class="container py-4 py-md-5">
+      <div class="row g-4 g-md-5 align-items-start">
+
+        <div class="col-md-4">
+          <app-book-cover [book]="book" />
+        </div>
+
+        <div class="col-md-8">
+          <app-book-info [book]="book" />
+
+          <div class="d-flex gap-2 pt-3 mt-1">
+            <button mat-raised-button (click)="addToCart(book.id)" [disabled]="isAddingToCart() || !authService.isLoggedIn()"
+              [matTooltip]="authService.isLoggedIn() ? '' : 'Prijavite se da dodate u korpu'">
+              <mat-icon>add_shopping_cart</mat-icon>
+              Dodaj u korpu
+            </button>
+          </div>
+
+          @if (authService.isLoggedIn()) {
+            <app-book-rating
+              [bookId]="book.id"
+              [userBoughtBook]="book.userBoughtBook"
+              [userHasRated]="book.userHasRated" />
+          }
+        </div>
+
+      </div>
+
+      <app-book-ratings-list [bookId]="book.id" />
+
+      <div class="pt-4 mt-2 border-top">
+        <a mat-flat-button routerLink="/books" class="back-btn fw-bold">
+          <mat-icon>arrow_back</mat-icon> Knjige
+        </a>
+      </div>
+    </div>
+
+  }
+}
