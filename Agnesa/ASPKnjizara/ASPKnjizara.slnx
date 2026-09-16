@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Application/Application.csproj" />
+  <Project Path="ASPKnjizara.API/ASPKnjizara.API.csproj" />
+  <Project Path="ASPKnjizara.DataAccess/ASPKnjizara.DataAccess.csproj" />
+  <Project Path="Domain/Domain.csproj" />
+  <Project Path="Implementation/Implementation.csproj" />
+  <Project Path="Tests/Tests.csproj" />
+</Solution>

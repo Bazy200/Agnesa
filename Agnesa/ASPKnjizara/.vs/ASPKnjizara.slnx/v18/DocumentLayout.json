@@ -1,0 +1,547 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\implementation\\usecases\\commands\\books\\efcreatebookcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|solutionrelative:implementation\\usecases\\commands\\books\\efcreatebookcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{390FEFA8-44BB-AFBC-7725-1384CD152D5B}|ASPKnjizara.API\\ASPKnjizara.API.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\aspknjizara.api\\jwt\\jwtuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{390FEFA8-44BB-AFBC-7725-1384CD152D5B}|ASPKnjizara.API\\ASPKnjizara.API.csproj|solutionrelative:aspknjizara.api\\jwt\\jwtuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\implementation\\validation\\bookvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|solutionrelative:implementation\\validation\\bookvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{390FEFA8-44BB-AFBC-7725-1384CD152D5B}|ASPKnjizara.API\\ASPKnjizara.API.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\aspknjizara.api\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{390FEFA8-44BB-AFBC-7725-1384CD152D5B}|ASPKnjizara.API\\ASPKnjizara.API.csproj|solutionrelative:aspknjizara.api\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\implementation\\usecases\\commands\\orders\\efcreateordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|solutionrelative:implementation\\usecases\\commands\\orders\\efcreateordercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{390FEFA8-44BB-AFBC-7725-1384CD152D5B}|ASPKnjizara.API\\ASPKnjizara.API.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\aspknjizara.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{390FEFA8-44BB-AFBC-7725-1384CD152D5B}|ASPKnjizara.API\\ASPKnjizara.API.csproj|solutionrelative:aspknjizara.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{390FEFA8-44BB-AFBC-7725-1384CD152D5B}|ASPKnjizara.API\\ASPKnjizara.API.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\aspknjizara.api\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{390FEFA8-44BB-AFBC-7725-1384CD152D5B}|ASPKnjizara.API\\ASPKnjizara.API.csproj|solutionrelative:aspknjizara.api\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\implementation\\usecases\\commands\\cart\\efaddtocartcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|solutionrelative:implementation\\usecases\\commands\\cart\\efaddtocartcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\implementation\\validation\\addtocartvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|solutionrelative:implementation\\validation\\addtocartvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{390FEFA8-44BB-AFBC-7725-1384CD152D5B}|ASPKnjizara.API\\ASPKnjizara.API.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\aspknjizara.api\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{390FEFA8-44BB-AFBC-7725-1384CD152D5B}|ASPKnjizara.API\\ASPKnjizara.API.csproj|solutionrelative:aspknjizara.api\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\application\\queries\\users\\igetusersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\queries\\users\\igetusersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\application\\queries\\user\\igetcurrentuserquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\queries\\user\\igetcurrentuserquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\implementation\\usecases\\queries\\publisher\\efgetpublishersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|solutionrelative:implementation\\usecases\\queries\\publisher\\efgetpublishersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\implementation\\usecases\\queries\\orders\\efgetordersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|solutionrelative:implementation\\usecases\\queries\\orders\\efgetordersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\implementation\\usecases\\queries\\discount\\efgetdiscountsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|solutionrelative:implementation\\usecases\\queries\\discount\\efgetdiscountsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2242FAF1-0F6E-7462-7597-65F1DDBCFE31}|ASPKnjizara.DataAccess\\ASPKnjizara.DataAccess.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\aspknjizara.dataaccess\\aspcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2242FAF1-0F6E-7462-7597-65F1DDBCFE31}|ASPKnjizara.DataAccess\\ASPKnjizara.DataAccess.csproj|solutionrelative:aspknjizara.dataaccess\\aspcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{390FEFA8-44BB-AFBC-7725-1384CD152D5B}|ASPKnjizara.API\\ASPKnjizara.API.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\aspknjizara.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{390FEFA8-44BB-AFBC-7725-1384CD152D5B}|ASPKnjizara.API\\ASPKnjizara.API.csproj|solutionrelative:aspknjizara.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{390FEFA8-44BB-AFBC-7725-1384CD152D5B}|ASPKnjizara.API\\ASPKnjizara.API.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\aspknjizara.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{390FEFA8-44BB-AFBC-7725-1384CD152D5B}|ASPKnjizara.API\\ASPKnjizara.API.csproj|solutionrelative:aspknjizara.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\application\\extensions\\paginateextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\extensions\\paginateextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\implementation\\usecases\\queries\\book\\efgetbookratingsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|solutionrelative:implementation\\usecases\\queries\\book\\efgetbookratingsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\implementation\\usecases\\queries\\book\\efgetsinglebookquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|solutionrelative:implementation\\usecases\\queries\\book\\efgetsinglebookquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\implementation\\usecases\\queries\\book\\efgetbooksquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|solutionrelative:implementation\\usecases\\queries\\book\\efgetbooksquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\implementation\\validation\\deletecategoryvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|solutionrelative:implementation\\validation\\deletecategoryvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\implementation\\validation\\deleteauthorvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|solutionrelative:implementation\\validation\\deleteauthorvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\implementation\\validation\\cityvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|solutionrelative:implementation\\validation\\cityvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\implementation\\validation\\categoryvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|solutionrelative:implementation\\validation\\categoryvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\implementation\\validation\\authorvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|solutionrelative:implementation\\validation\\authorvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{390FEFA8-44BB-AFBC-7725-1384CD152D5B}|ASPKnjizara.API\\ASPKnjizara.API.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\aspknjizara.api\\controllers\\seedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{390FEFA8-44BB-AFBC-7725-1384CD152D5B}|ASPKnjizara.API\\ASPKnjizara.API.csproj|solutionrelative:aspknjizara.api\\controllers\\seedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\implementation\\usecases\\commands\\books\\efdeletebookcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|solutionrelative:implementation\\usecases\\commands\\books\\efdeletebookcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{390FEFA8-44BB-AFBC-7725-1384CD152D5B}|ASPKnjizara.API\\ASPKnjizara.API.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\aspknjizara.api\\apiextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{390FEFA8-44BB-AFBC-7725-1384CD152D5B}|ASPKnjizara.API\\ASPKnjizara.API.csproj|solutionrelative:aspknjizara.api\\apiextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\implementation\\usecasehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|solutionrelative:implementation\\usecasehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|d:\\program files\\ict\\angular\\agnesa_ispit\\aspknjizara\\implementation\\usecases\\commands\\cart\\efupdatecartquantitycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B9A393E-C20B-463B-5265-AB68460542F6}|Implementation\\Implementation.csproj|solutionrelative:implementation\\usecases\\commands\\cart\\efupdatecartquantitycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EfCreateBookCommand.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Commands\\Books\\EfCreateBookCommand.cs",
+              "RelativeDocumentMoniker": "Implementation\\UseCases\\Commands\\Books\\EfCreateBookCommand.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Commands\\Books\\EfCreateBookCommand.cs",
+              "RelativeToolTip": "Implementation\\UseCases\\Commands\\Books\\EfCreateBookCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T08:58:00.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.API\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "ASPKnjizara.API\\Controllers\\BooksController.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.API\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "ASPKnjizara.API\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T08:57:54.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EfCreateOrderCommand.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Commands\\Orders\\EfCreateOrderCommand.cs",
+              "RelativeDocumentMoniker": "Implementation\\UseCases\\Commands\\Orders\\EfCreateOrderCommand.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Commands\\Orders\\EfCreateOrderCommand.cs",
+              "RelativeToolTip": "Implementation\\UseCases\\Commands\\Orders\\EfCreateOrderCommand.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T22:52:43.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EfAddToCartCommand.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Commands\\Cart\\EfAddToCartCommand.cs",
+              "RelativeDocumentMoniker": "Implementation\\UseCases\\Commands\\Cart\\EfAddToCartCommand.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Commands\\Cart\\EfAddToCartCommand.cs",
+              "RelativeToolTip": "Implementation\\UseCases\\Commands\\Cart\\EfAddToCartCommand.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T15:48:55.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UploadController.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.API\\Controllers\\UploadController.cs",
+              "RelativeDocumentMoniker": "ASPKnjizara.API\\Controllers\\UploadController.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.API\\Controllers\\UploadController.cs",
+              "RelativeToolTip": "ASPKnjizara.API\\Controllers\\UploadController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T14:25:44.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JwtUser.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.API\\JWT\\JwtUser.cs",
+              "RelativeDocumentMoniker": "ASPKnjizara.API\\JWT\\JwtUser.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.API\\JWT\\JwtUser.cs",
+              "RelativeToolTip": "ASPKnjizara.API\\JWT\\JwtUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T08:25:45.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EfGetPublishersQuery.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Queries\\Publisher\\EfGetPublishersQuery.cs",
+              "RelativeDocumentMoniker": "Implementation\\UseCases\\Queries\\Publisher\\EfGetPublishersQuery.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Queries\\Publisher\\EfGetPublishersQuery.cs",
+              "RelativeToolTip": "Implementation\\UseCases\\Queries\\Publisher\\EfGetPublishersQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T08:25:05.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookValidation.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\Validation\\BookValidation.cs",
+              "RelativeDocumentMoniker": "Implementation\\Validation\\BookValidation.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\Validation\\BookValidation.cs",
+              "RelativeToolTip": "Implementation\\Validation\\BookValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T20:46:13.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "ASPKnjizara.API\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.API\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "ASPKnjizara.API\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T23:01:27.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EfGetOrdersQuery.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Queries\\Orders\\EfGetOrdersQuery.cs",
+              "RelativeDocumentMoniker": "Implementation\\UseCases\\Queries\\Orders\\EfGetOrdersQuery.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Queries\\Orders\\EfGetOrdersQuery.cs",
+              "RelativeToolTip": "Implementation\\UseCases\\Queries\\Orders\\EfGetOrdersQuery.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T08:24:48.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EfGetDiscountsQuery.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Queries\\Discount\\EfGetDiscountsQuery.cs",
+              "RelativeDocumentMoniker": "Implementation\\UseCases\\Queries\\Discount\\EfGetDiscountsQuery.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Queries\\Discount\\EfGetDiscountsQuery.cs",
+              "RelativeToolTip": "Implementation\\UseCases\\Queries\\Discount\\EfGetDiscountsQuery.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T08:24:21.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddToCartValidation.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\Validation\\AddToCartValidation.cs",
+              "RelativeDocumentMoniker": "Implementation\\Validation\\AddToCartValidation.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\Validation\\AddToCartValidation.cs",
+              "RelativeToolTip": "Implementation\\Validation\\AddToCartValidation.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T20:46:01.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.API\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "ASPKnjizara.API\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.API\\Controllers\\CartController.cs",
+              "RelativeToolTip": "ASPKnjizara.API\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACcAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-04T16:42:08.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IGetCurrentUserQuery.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Application\\Queries\\User\\IGetCurrentUserQuery.cs",
+              "RelativeDocumentMoniker": "Application\\Queries\\User\\IGetCurrentUserQuery.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Application\\Queries\\User\\IGetCurrentUserQuery.cs",
+              "RelativeToolTip": "Application\\Queries\\User\\IGetCurrentUserQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T08:28:19.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IGetUsersQuery.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Application\\Queries\\Users\\IGetUsersQuery.cs",
+              "RelativeDocumentMoniker": "Application\\Queries\\Users\\IGetUsersQuery.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Application\\Queries\\Users\\IGetUsersQuery.cs",
+              "RelativeToolTip": "Application\\Queries\\Users\\IGetUsersQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T08:28:23.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.API\\Program.cs",
+              "RelativeDocumentMoniker": "ASPKnjizara.API\\Program.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.API\\Program.cs",
+              "RelativeToolTip": "ASPKnjizara.API\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T07:50:17.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ASPContext.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.DataAccess\\ASPContext.cs",
+              "RelativeDocumentMoniker": "ASPKnjizara.DataAccess\\ASPContext.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.DataAccess\\ASPContext.cs",
+              "RelativeToolTip": "ASPKnjizara.DataAccess\\ASPContext.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAA0wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T07:49:53.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ASPKnjizara.API\\appsettings.Development.json",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.API\\appsettings.Development.json",
+              "RelativeToolTip": "ASPKnjizara.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-06T07:49:39.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PaginateExtension.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Application\\Extensions\\PaginateExtension.cs",
+              "RelativeDocumentMoniker": "Application\\Extensions\\PaginateExtension.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Application\\Extensions\\PaginateExtension.cs",
+              "RelativeToolTip": "Application\\Extensions\\PaginateExtension.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T07:44:09.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EfGetBookRatingsQuery.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Queries\\Book\\EfGetBookRatingsQuery.cs",
+              "RelativeDocumentMoniker": "Implementation\\UseCases\\Queries\\Book\\EfGetBookRatingsQuery.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Queries\\Book\\EfGetBookRatingsQuery.cs",
+              "RelativeToolTip": "Implementation\\UseCases\\Queries\\Book\\EfGetBookRatingsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T07:37:13.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EfGetSingleBookQuery.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Queries\\Book\\EfGetSingleBookQuery.cs",
+              "RelativeDocumentMoniker": "Implementation\\UseCases\\Queries\\Book\\EfGetSingleBookQuery.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Queries\\Book\\EfGetSingleBookQuery.cs",
+              "RelativeToolTip": "Implementation\\UseCases\\Queries\\Book\\EfGetSingleBookQuery.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T07:36:38.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EfGetBooksQuery.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Queries\\Book\\EfGetBooksQuery.cs",
+              "RelativeDocumentMoniker": "Implementation\\UseCases\\Queries\\Book\\EfGetBooksQuery.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Queries\\Book\\EfGetBooksQuery.cs",
+              "RelativeToolTip": "Implementation\\UseCases\\Queries\\Book\\EfGetBooksQuery.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T07:36:31.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DeleteCategoryValidation.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\Validation\\DeleteCategoryValidation.cs",
+              "RelativeDocumentMoniker": "Implementation\\Validation\\DeleteCategoryValidation.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\Validation\\DeleteCategoryValidation.cs",
+              "RelativeToolTip": "Implementation\\Validation\\DeleteCategoryValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T20:46:58.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DeleteAuthorValidation.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\Validation\\DeleteAuthorValidation.cs",
+              "RelativeDocumentMoniker": "Implementation\\Validation\\DeleteAuthorValidation.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\Validation\\DeleteAuthorValidation.cs",
+              "RelativeToolTip": "Implementation\\Validation\\DeleteAuthorValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T20:46:51.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CityValidation.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\Validation\\CityValidation.cs",
+              "RelativeDocumentMoniker": "Implementation\\Validation\\CityValidation.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\Validation\\CityValidation.cs",
+              "RelativeToolTip": "Implementation\\Validation\\CityValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T20:46:49.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CategoryValidation.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\Validation\\CategoryValidation.cs",
+              "RelativeDocumentMoniker": "Implementation\\Validation\\CategoryValidation.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\Validation\\CategoryValidation.cs",
+              "RelativeToolTip": "Implementation\\Validation\\CategoryValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T20:46:24.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AuthorValidation.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\Validation\\AuthorValidation.cs",
+              "RelativeDocumentMoniker": "Implementation\\Validation\\AuthorValidation.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\Validation\\AuthorValidation.cs",
+              "RelativeToolTip": "Implementation\\Validation\\AuthorValidation.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T20:46:05.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SeedController.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.API\\Controllers\\SeedController.cs",
+              "RelativeDocumentMoniker": "ASPKnjizara.API\\Controllers\\SeedController.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.API\\Controllers\\SeedController.cs",
+              "RelativeToolTip": "ASPKnjizara.API\\Controllers\\SeedController.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAAAMcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T19:37:32.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EfDeleteBookCommand.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Commands\\Books\\EfDeleteBookCommand.cs",
+              "RelativeDocumentMoniker": "Implementation\\UseCases\\Commands\\Books\\EfDeleteBookCommand.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Commands\\Books\\EfDeleteBookCommand.cs",
+              "RelativeToolTip": "Implementation\\UseCases\\Commands\\Books\\EfDeleteBookCommand.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T19:24:18.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ApiExtensions.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.API\\ApiExtensions.cs",
+              "RelativeDocumentMoniker": "ASPKnjizara.API\\ApiExtensions.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\ASPKnjizara.API\\ApiExtensions.cs",
+              "RelativeToolTip": "ASPKnjizara.API\\ApiExtensions.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAowIsAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T19:23:30.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UseCaseHandler.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCaseHandler.cs",
+              "RelativeDocumentMoniker": "Implementation\\UseCaseHandler.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCaseHandler.cs",
+              "RelativeToolTip": "Implementation\\UseCaseHandler.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T12:08:48.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "EfUpdateCartQuantityCommand.cs",
+              "DocumentMoniker": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Commands\\Cart\\EfUpdateCartQuantityCommand.cs",
+              "RelativeDocumentMoniker": "Implementation\\UseCases\\Commands\\Cart\\EfUpdateCartQuantityCommand.cs",
+              "ToolTip": "D:\\Program Files\\ICT\\Angular\\Agnesa_ispit\\ASPKnjizara\\Implementation\\UseCases\\Commands\\Cart\\EfUpdateCartQuantityCommand.cs",
+              "RelativeToolTip": "Implementation\\UseCases\\Commands\\Cart\\EfUpdateCartQuantityCommand.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T12:50:51.591Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{87654321-4321-4321-4321-987654321cba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

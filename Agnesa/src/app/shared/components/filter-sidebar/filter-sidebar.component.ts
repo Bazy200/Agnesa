@@ -44,7 +44,7 @@ export class FilterSidebarComponent {
   }
 
   setPrice(key: 'priceFrom' | 'priceTo', raw: string): void {
-    const value = parseFloat(raw);
+    const value = Number(raw);
     this.set(key, isNaN(value) || value <= 0 ? null : value);
   }
 

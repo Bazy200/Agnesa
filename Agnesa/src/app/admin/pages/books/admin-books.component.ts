@@ -54,7 +54,7 @@ export class AdminBooksComponent {
       bookName: b.bookName,
       author: b.author,
       price: this.currencyPipe.transform(b.price, 'RSD', 'code', '1.0-2') ?? '—',
-      rating: b.rating != null ? `${b.rating} ★` : '—',
+      rating: b.rating != null ? `${b.rating} ` : '—',
       discount: b.discount > 0 ? `${b.discount}%` : null,
     } as TableRow))
   );

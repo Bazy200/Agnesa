@@ -19,15 +19,25 @@ import { BookRatingsListComponent } from './sections/book-ratings-list/book-rati
 @Component({
   selector: 'app-book-detail',
   standalone: true,
-  imports: [AsyncPipe, RouterLink, PageBannerComponent, ...MATERIAL_MODULES, NgxScrollAnimationsDirective, BookCoverComponent, BookInfoComponent, BookRatingComponent, BookRatingsListComponent],
+  imports: [
+    AsyncPipe,
+    RouterLink,
+    PageBannerComponent,
+    ...MATERIAL_MODULES,
+    NgxScrollAnimationsDirective,
+    BookCoverComponent,
+    BookInfoComponent,
+    BookRatingComponent,
+    BookRatingsListComponent,
+  ],
   templateUrl: './book-detail.component.html',
-  styleUrl: './book-detail.component.css'
+  styleUrl: './book-detail.component.css',
 })
 export class BookDetailComponent {
-  private readonly route        = inject(ActivatedRoute);
+  private readonly route = inject(ActivatedRoute);
   private readonly booksService = inject(BooksService);
-  private readonly cartService  = inject(CartService);
-  private readonly snackBar     = inject(MatSnackBar);
+  private readonly cartService = inject(CartService);
+  private readonly snackBar = inject(MatSnackBar);
   protected readonly authService = inject(AuthService);
 
   protected readonly isAddingToCart = signal(false);
@@ -37,9 +47,9 @@ export class BookDetailComponent {
     switchMap((id) =>
       this.booksService.getBookDetail(id).pipe(
         map((book) => ({ loading: false, book })),
-        startWith({ loading: true, book: undefined as IBookDetail | undefined })
-      )
-    )
+        startWith({ loading: true, book: undefined as IBookDetail | undefined }),
+      ),
+    ),
   );
 
   protected addToCart(bookId: number): void {
@@ -48,13 +58,14 @@ export class BookDetailComponent {
       next: () => {
         this.cartService.reload();
         this.isAddingToCart.set(false);
-        this.snackBar.open('Knjiga dodana u korpu!', 'Korpa', { duration: 3000 });
+        this.snackBar.open('Knjiga dodana u korpu', 'Korpa', { duration: 3000 });
       },
       error: (err: HttpErrorResponse) => {
         this.isAddingToCart.set(false);
-        const msg = err.status === 422 && Array.isArray(err.error) && err.error.length > 0
-          ? err.error[0]?.error
-          : 'Greška pri dodavanju u korpu.';
+        const msg =
+          err.status === 422 && Array.isArray(err.error) && err.error.length > 0
+            ? err.error[0]?.error
+            : 'Greška pri dodavanju u korpu.';
         this.snackBar.open(msg, 'Zatvori', { duration: 4000 });
       },
     });
